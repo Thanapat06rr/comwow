@@ -6,7 +6,7 @@ const url='http://127.0.0.1:3177'
 try{
  await new Promise(resolve=>setTimeout(resolve,3000))
  const html=await (await fetch(url)).text()
- assert(!html.includes('480000'))
+ assert(!html.includes('dashboard-v1'))
  const action=html.match(/name="(\$ACTION_ID_[^"]+)"/)[1]
  for(const value of [crypto.randomUUID(),password]){
  const body=new FormData()
@@ -16,7 +16,7 @@ try{
  if(value!==password){assert(!cookie);assert.match(res.headers.get('location'),/invalid/);continue}
  assert(cookie)
  const home=await (await fetch(url,{headers:{cookie:cookie.split(';')[0]}})).text()
- assert(home.includes('480,000'))
+ assert(home.includes('202,159'))
  console.log('Login smoke passed')
  }
 }finally{server.kill()}

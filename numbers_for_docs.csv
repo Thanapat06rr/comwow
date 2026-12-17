@@ -1,0 +1,7 @@
+﻿key,value,unit,ข้อความที่แสดง
+draft_raw_records,204000.0,ระเบียน,"[DRAFT] ข้อมูลต้นฉบับ 204,000 ระเบียน"
+draft_clean_records,202159.0,ระเบียน,"[DRAFT] ข้อมูลหลัง Cleaning 202,159 ระเบียน"
+draft_removed_duplicates,1841.0,ระเบียน,"[DRAFT] ลบแถวซ้ำ 1,841 ระเบียน"
+draft_height_repaired,9998.0,ค่า,"[DRAFT] แก้ไขส่วนสูง 9,998 ค่า"
+draft_age_quarantined,5999.0,ค่า,"[DRAFT] พักค่าอายุ 5,999 ค่า"
+draft_record_retention_pct,99.09754901960784,%,[DRAFT] รักษาระเบียนไว้ 99.10%
